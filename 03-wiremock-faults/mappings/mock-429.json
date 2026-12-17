@@ -1,0 +1,30 @@
+{
+  "name": "mock-429",
+  "priority": 1,
+  "request": {
+    "method": "POST",
+    "urlPath": "/v1/chat/completions",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": {
+          "expression": "$.model",
+          "equalTo": "mock-429"
+        }
+      }
+    ]
+  },
+  "response": {
+    "status": 429,
+    "headers": {
+      "Content-Type": "application/json",
+      "Retry-After": "5"
+    },
+    "jsonBody": {
+      "error": {
+        "message": "Rate limit exceeded (mock)",
+        "type": "mock_error",
+        "code": "rate_limit_exceeded"
+      }
+    }
+  }
+}

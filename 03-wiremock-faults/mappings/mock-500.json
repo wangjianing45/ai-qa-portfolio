@@ -1,0 +1,29 @@
+{
+  "name": "mock-500",
+  "priority": 1,
+  "request": {
+    "method": "POST",
+    "urlPath": "/v1/chat/completions",
+    "bodyPatterns": [
+      {
+        "matchesJsonPath": {
+          "expression": "$.model",
+          "equalTo": "mock-500"
+        }
+      }
+    ]
+  },
+  "response": {
+    "status": 500,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": {
+      "error": {
+        "message": "Internal server error (mock)",
+        "type": "mock_error",
+        "code": "internal_error"
+      }
+    }
+  }
+}
