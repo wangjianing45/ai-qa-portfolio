@@ -1,6 +1,6 @@
 # AI QA Portfolio — Jianing Wang
 
-AI product QA engineer with 3 years of experience (Weibo, Bilibili, Alibaba DingTalk), focused on LLM-powered features: streaming-output metrics, hallucination and prompt-injection testing, RAG verification, and regression strategies for nondeterministic outputs.
+Software QA engineer with 3 years of experience across a mobile game and web platform (Bilibili), AI features in an enterprise collaboration product (Alibaba DingTalk), an industrial B2B platform, and a connected-car mobile app. Focused on LLM-powered features: streaming-output metrics, hallucination and prompt-injection testing, RAG verification, and regression strategies for nondeterministic outputs.
 
 This repository collects three small, runnable pieces of that toolkit. Each one targets a failure mode that generic functional testing misses.
 
@@ -26,7 +26,7 @@ Reproducible reports: exact prompts, payloads, timings, severity, and suggested 
 
 # AI 测试作品集（中文说明）
 
-3 年 AI 产品测试经验（微博 / 哔哩哔哩 / 阿里钉钉），专注大模型应用质量保障。
+3 年软件测试经验：手游与 Web 平台（哔哩哔哩）、企业协作产品 AI 功能（阿里钉钉）、工业 B 端平台、车联网 APP。专注大模型应用质量保障：流式输出指标、幻觉与提示词注入测试、RAG 核验、非确定性输出的回归策略。
 
 - `01-sse-probe/`：mitmproxy 流式探针，测首字延迟、chunk 数、最大间隔、总时长。
 - `02-llm-security/`：garak 探针选型与三档跑法（注入 / 泄露 / 幻觉），FAIL 用例抽成回归种子。
